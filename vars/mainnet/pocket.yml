@@ -9,7 +9,7 @@ binary_processing: targz
 genesis: 'https://snapshots.polkachu.com/genesis/pocket/genesis.json'
 addrbook_file: 'https://snapshots.polkachu.com/addrbook/pocket/addrbook.json'
 seeds: 'ade4d8bc8cbe014af6ebdf3cb7b1e9ad36f412c0@seeds.polkachu.com:33456'
-snapshot_url: 'https://snapshots.polkachu.com/snapshots/pocket/pocket_642573.tar.lz4'
+snapshot_url: 'https://snapshots.polkachu.com/snapshots/pocket/pocket_642573.tar.lz4'https://github.com/pokt-network/poktroll/releases/download/v0.1.37/pocket_linux_amd64.tar.gz
 custom_port_prefix: 146
 minimum_gas_price: '0.001upokt'
 
