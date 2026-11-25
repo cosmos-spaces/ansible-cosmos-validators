@@ -2,7 +2,7 @@ chain: osmosis
 folder: '.osmosisd'
 daemon: osmosisd
 chain_id: osmosis-1 
-node_version: 'v32.0.0'
+node_version: 'v32.0.1'
 repo: 'https://github.com/osmosis-labs/osmosis'
 genesis: 'https://snapshots.polkachu.com/genesis/osmosis/genesis.json'
 addrbook_file: 'https://snapshots.kjnodes.com/osmosis/addrbook.json'
