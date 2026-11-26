@@ -3,6 +3,8 @@
   get_url:
     url: '{{ binary }}'
     dest: '/tmp/{{ daemon }}'
+    # With a checksum, a stale /tmp copy is re-downloaded instead of silently reused.
+    checksum: '{{ binary_checksum | default(omit) }}'
 
 - name: Copy binary
   copy:
