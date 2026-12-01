@@ -2,7 +2,12 @@ chain: cosmos
 folder: '.gaia'
 daemon: gaiad
 chain_id: provider
-node_version: 'v29.1.0-rc0'
+node_version: 'v29.2.0'
+# v29.2.0 is a binary-only security release (no source; do not build from a tag) and a
+# non-governance swap: upgrade_folder stays v29.1.0 and the binary is replaced in place.
+binary: 'https://github.com/cosmos/gaia/releases/download/v29.2.0/gaiad-v29.2.0-linux-amd64'
+binary_processing: default
+binary_checksum: 'sha256:0ea4213c8aa73e541f533671ca75d7e41d957ccbc59e81eaee39b3ade8f4caaf'
 repo: https://github.com/cosmos/gaia
 genesis: 'https://snapshots.kjnodes.com/cosmoshub-testnet/genesis.json'
 addrbook_file: 'https://snapshots.kjnodes.com/cosmoshub-testnet/addrbook.json'
