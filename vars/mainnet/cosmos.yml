@@ -2,12 +2,17 @@ chain: cosmos
 folder: '.gaia'
 daemon: gaiad
 chain_id: cosmoshub-4
-node_version: 'v29.1.0'
+node_version: 'v29.2.0'
+# v29.2.0 is a binary-only security release (no source; do not build from a tag) and a
+# non-governance swap: upgrade_folder stays v29.1.0 and the binary is replaced in place.
+binary: 'https://github.com/cosmos/gaia/releases/download/v29.2.0/gaiad-v29.2.0-linux-amd64'
+binary_processing: default
+binary_checksum: 'sha256:0ea4213c8aa73e541f533671ca75d7e41d957ccbc59e81eaee39b3ade8f4caaf'
 repo: 'https://github.com/cosmos/gaia'
 genesis: 'https://snapshots.polkachu.com/genesis/cosmos/genesis.json'
 addrbook_file: 'https://snapshots.polkachu.com/addrbook/cosmos/addrbook.json'
 seeds: 'ade4d8bc8cbe014af6ebdf3cb7b1e9ad36f412c0@seeds.polkachu.com:14956'
-snapshot_url: 'https://snapshots.polkachu.com/snapshots/cosmos/cosmos_32962600.tar.lz4'
+snapshot_url: 'https://snapshots.polkachu.com/snapshots/cosmos/cosmos_34184885.tar.lz4'
 custom_port_prefix: 122
 minimum_gas_price: '0.005uatom'
 
