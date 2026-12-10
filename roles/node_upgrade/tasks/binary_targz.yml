@@ -5,6 +5,7 @@
     dest: '/tmp/binary.tar.gz'
     mode: '0700'
     force: yes
+    checksum: '{{ binary_checksum | default(omit) }}'
 
 - name: unarchive binary file
   unarchive:

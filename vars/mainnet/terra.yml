@@ -2,10 +2,12 @@ chain: terra
 folder: '.terra'
 daemon: terrad
 chain_id: phoenix-1
-node_version: 'v2.22.0'
+node_version: 'v2.22.1'
 repo: https://github.com/phoenix-directive/core
-binary: "https://github.com/phoenix-directive/core/releases/download/v2.22.0/terra_2.22.0_Linux_x86_64.tar.gz"
+# v2.22.1: coordinated halt-height patch at 24136000 (no gov upgrade); binary swapped in place under upgrades/v2.22.
+binary: "https://github.com/phoenix-directive/core/releases/download/v2.22.1/terra_2.22.1_Linux_x86_64.tar.gz"
 binary_processing: targz
+binary_checksum: 'sha256:82a1dc3ca4dc6d12f1e970dfe83d0577b85e29ef0a31903d392f7b137e560e57'
 genesis: 'https://snapshots.polkachu.com/genesis/terra/genesis.json'
 seeds: 'ade4d8bc8cbe014af6ebdf3cb7b1e9ad36f412c0@seeds.polkachu.com:11756'
 snapshot_url: 'https://snapshots.polkachu.com/snapshots/terra/terra_19239761.tar.lz4'
