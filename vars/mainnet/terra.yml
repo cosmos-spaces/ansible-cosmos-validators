@@ -4,7 +4,7 @@ daemon: terrad
 chain_id: phoenix-1
 node_version: 'v2.22.1'
 repo: https://github.com/phoenix-directive/core
-# v2.22.1: coordinated halt-height patch at 24136000 (no gov upgrade); binary swapped in place under upgrades/v2.22.
+# v2.22.1: governance upgrade "v2.22.1" at height 24136000.
 binary: "https://github.com/phoenix-directive/core/releases/download/v2.22.1/terra_2.22.1_Linux_x86_64.tar.gz"
 binary_processing: targz
 binary_checksum: 'sha256:82a1dc3ca4dc6d12f1e970dfe83d0577b85e29ef0a31903d392f7b137e560e57'
@@ -14,7 +14,7 @@ snapshot_url: 'https://snapshots.polkachu.com/snapshots/terra/terra_19239761.tar
 custom_port_prefix: 111
 minimum_gas_price: '0.018ibc/2C962DAB9F57FE0921435426AE75196009FAA1981BF86991203C8411F8980FDB,0.018ibc/B3504E092456BA618CC28AC671A71FB08C6CA0FD0BE7C8A5B5A3E2DD933CC9E4'
 
-upgrade_folder: 'v2.22'
+upgrade_folder: 'v2.22.1'
 
 
 # Snapshot
