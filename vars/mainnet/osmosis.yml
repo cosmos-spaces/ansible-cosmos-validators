@@ -2,12 +2,12 @@ chain: osmosis
 folder: '.osmosisd'
 daemon: osmosisd
 chain_id: osmosis-1 
-node_version: 'v32.0.4'
+node_version: 'v33.0.0'
 repo: 'https://github.com/osmosis-labs/osmosis'
-# v32.0.4: binary swap (no gov upgrade) fixing the IAVL app hash mismatch of 2026-12-11. Stays in upgrades/v32.
-binary: 'https://github.com/osmosis-labs/osmosis/releases/download/v32.0.4/osmosisd-32.0.4-linux-amd64'
+# v33: gov upgrade (prop 1072) at height 78391000.
+binary: 'https://github.com/osmosis-labs/osmosis/releases/download/v33.0.0/osmosisd-33.0.0-linux-amd64'
 binary_processing: default
-binary_checksum: 'sha256:df0c06a69aa41e57be9cea76810224abede5901acae9eade3df7f1b3349e668d'
+binary_checksum: 'sha256:4ee1e1a333e65ba2b76ec96730f973aeb4e7b5592f4630ef16890ffbb8f93995'
 genesis: 'https://snapshots.polkachu.com/genesis/osmosis/genesis.json'
 addrbook_file: 'https://snapshots.kjnodes.com/osmosis/addrbook.json'
 seeds: '400f3d9e30b69e78a7fb891f60d76fa3c73f0ecc@osmosis.rpc.kjnodes.com:12959'
@@ -15,7 +15,7 @@ snapshot_url: 'https://snapshots.polkachu.com/snapshots/osmosis/osmosis_77636716
 custom_port_prefix: 127
 minimum_gas_price: "0.0025uosmo"
 
-upgrade_folder: 'v32'
+upgrade_folder: 'v33'
 
 # Snapshot
 snapshot_hour: "*/6"
