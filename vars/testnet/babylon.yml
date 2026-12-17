@@ -2,12 +2,12 @@ chain: babylon
 folder: .babylond
 daemon: babylond
 chain_id: bbn-test-6
-node_version: "v4.8.0"
+node_version: "v5.0.1"
 repo: "https://github.com/babylonlabs-io/babylon"
-# v4.8.0 is a security release with private source: use the official testnet binary.
-binary: "https://github.com/babylonlabs-io/babylon/releases/download/v4.8.0/babylon-testnet-4.8.0-linux-amd64"
+# v5 (BTC staking sunset) gov upgrade at 3793015: official testnet binary per networks repo upgrade_binaries.json.
+binary: "https://github.com/babylonlabs-io/babylon/releases/download/v5.0.1/babylon-testnet-5.0.1-linux-amd64"
 binary_processing: default
-binary_checksum: "sha256:a44526adea736b5814ff9eda6812038268d4fbeaed0183fcbb17bcb70c54ce2e"
+binary_checksum: "sha256:36232cc1dd88ed00637cff1f49aca1e15663ac1604bde4f515f383e9ccdf0831"
 genesis: "https://raw.githubusercontent.com/babylonlabs-io/networks/refs/heads/main/bbn-test-6/network-artifacts/genesis.json"
 seeds: "ade4d8bc8cbe014af6ebdf3cb7b1e9ad36f412c0@testnet-seeds.polkachu.com:20656"
 addrbook_file: "https://snapshots.polkachu.com/testnet-addrbook/babylon/addrbook.json"
@@ -17,7 +17,7 @@ custom_port_prefix: 136
 indexer: "kv"
 enablegrpc: true
 
-upgrade_folder: v4.8
+upgrade_folder: v5
 
 make_overwrite: 'BABYLON_BUILD_OPTIONS=testnet make install'
 
