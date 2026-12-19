@@ -2,8 +2,12 @@ chain: juno
 folder: '.juno'
 daemon: junod
 chain_id: juno-1 
-node_version: 'v31.0.0'
+node_version: 'v31.1.0'
 repo: 'https://github.com/CosmosContracts/juno'
+# v31.1.0: emergency fix for the halt at 44865567 (no gov upgrade). Official static binary, stays in upgrades/v31.
+binary: 'https://github.com/CosmosContracts/juno/releases/download/v31.1.0/junod'
+binary_processing: default
+binary_checksum: 'sha256:37595424f5af560a289f0e29b3155fc21d94ae7ebbcfdd0aa0ce5efeed7813e9'
 genesis: 'https://snapshots.polkachu.com/genesis/juno/genesis.json'
 addrbook_file: 'https://snapshots.polkachu.com/addrbook/juno/addrbook.json'
 seeds: 'ade4d8bc8cbe014af6ebdf3cb7b1e9ad36f412c0@seeds.polkachu.com:12656'
