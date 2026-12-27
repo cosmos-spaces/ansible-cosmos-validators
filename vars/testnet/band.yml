@@ -2,11 +2,15 @@ chain: band
 folder: '.band'
 daemon: bandd
 chain_id: band-v3-testnet-1
-node_version: v3.1.0
+node_version: v3.2.0
 repo: 'https://github.com/bandprotocol/chain'
+# v3_2: gov upgrade (prop 18) at height 63111000. Official static binary.
+binary: 'https://github.com/bandprotocol/chain/releases/download/v3.2.0/bandd-v3.2.0-linux-amd64'
+binary_processing: default
+binary_checksum: 'sha256:e09fb795a80c9a48cdc8ef8070065bd9dc4192a7aabca478581e15b776363c1a'
 genesis: https://raw.githubusercontent.com/bandprotocol/launch/master/band-v3-testnet-1/genesis.json
 seeds: 'cf91ef30a9877d7cf0e654d5f75f8d68ff6ee4e7@34.2.133.3:26656,cbe055146a4607c3db5909bfa20e9e0c5ea95f90@35.212.1.35:26656'
 custom_port_prefix: 113
 minimum_gas_price: '0.0025uband'
 
-upgrade_folder: v3_1
+upgrade_folder: v3_2
